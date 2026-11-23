@@ -16,6 +16,24 @@ HTML. Everything else — CSS, JavaScript, SVG icons, logo, favicon — is inlin
 Drag the folder onto Netlify. Nothing else to configure, and no Calendly plan
 feature is required.
 
+```
+index.html      the whole site
+og-image.png    link-preview card
+robots.txt      points crawlers at the sitemap
+sitemap.xml     the one page
+```
+
+`robots.txt` and `sitemap.xml` only matter once you add the site to Google
+Search Console (Settings → add property → verify by DNS, then submit
+`https://retainr.studio/sitemap.xml`). The site is indexable without them.
+
+## What search engines and AI answers see
+
+The page carries two pieces of structured data: `FAQPage` for the five
+questions, and `ProfessionalService` naming Retainr, what it does, the email
+address and Gio as founder. That second one is what an AI answer reads when
+deciding who this business is — worth updating if the offer changes.
+
 ## The path a visitor takes
 
 1. **Four questions** at the bottom of the homepage — what they sell, where

@@ -1,0 +1,5 @@
+# retainr.studio
+User-agent: *
+Allow: /
+
+Sitemap: https://retainr.studio/sitemap.xml
